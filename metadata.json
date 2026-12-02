@@ -1,0 +1,6 @@
+{
+  "name": "S.P.E.A.R.",
+  "description": "S.P.E.A.R. (Systemic Prevention, Elite Awareness & Resilience) — A comprehensive cybersecurity awareness, AI scam detection, and incident reporting platform for students, families, and senior citizens.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
